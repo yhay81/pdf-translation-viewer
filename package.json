@@ -128,14 +128,14 @@
     "harness": "node harness/server.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.7",
-    "@types/vscode": "1.104.0",
-    "@vscode/test-electron": "^3.1.0",
+    "@types/node": "^26.6.12",
+    "@types/vscode": "1.150.0",
+    "@vscode/test-electron": "^4.0.0",
     "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
-    "ovsx": "^1.4.0",
+    "ovsx": "^1.5.0",
     "pdfjs-dist": "6.5.438",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "@vscode/vsce": {
